@@ -45,11 +45,12 @@ export const VENDOR_TOKEN_MAP: Record<ConsentVendorKey, string[]> = {
   firebaseAnalytics: ['firebase analytics', 'firebase_analytics', 'analytics'],
   firebaseCrashlytics: ['firebase crashlytics', 'firebase_crashlytics', 'crashlytics', 'crash'],
   sentry: ['sentry', 'crash', 'diagnostic'],
-  adjust: ['adjust', 'attribution'],
+  // @feature:adjust:start [disabled]
+  // adjust: ['adjust', 'attribution'],
+  // @feature:adjust:end
   // @feature:admob:start [disabled]
   // admob: ['admob', 'google mobile ads', 'advertising', 'marketing', 'ads'],
   // @feature:admob:end
-  applovin: ['applovin', 'max', 'advertising', 'marketing', 'ads'],
   facebook: ['facebook', 'meta', 'advertising', 'marketing', 'ads'],
   revenuecat: ['revenuecat', 'purchase', 'subscription', 'personalization', 'personalisation'],
   remoteConfig: ['remote config', 'remote_config', 'firebase remote config'],
@@ -109,7 +110,6 @@ export const KNOWN_TEMPLATE_IDS: Record<string, TemplateGrant> = {
   // @feature:admob:start [disabled]
   // 'r7rvuoyDz':       { vendorKey: 'admob',     grants: ['advertising'] },   // AdMob
   // @feature:admob:end
-  'fHczTMzX8':       { vendorKey: 'applovin',  grants: ['advertising'] },   // AppLovin
   '1XvFW-Y2k':       { vendorKey: 'facebook',  grants: ['advertising'] },   // Facebook
   'ax0Nljnj2szF_r':  { vendorKey: 'facebook',  grants: ['advertising'] },   // Facebook Audience Network
   'ocv9HNX_g':       { vendorKey: 'facebook',  grants: ['advertising'] },   // Facebook SDK
@@ -203,7 +203,9 @@ export function isVendorAllowed(consent: ConsentResult, vendor: ConsentVendorKey
 export function isAnalyticsAllowed(consent: ConsentResult): boolean {
   return (
     isVendorAllowed(consent, 'firebaseAnalytics') ||
-    isVendorAllowed(consent, 'adjust') ||
+    // @feature:adjust:start [disabled]
+    // isVendorAllowed(consent, 'adjust') ||
+    // @feature:adjust:end
     isVendorAllowed(consent, 'remoteConfig') ||
     consent.grants.analytics
   );
@@ -222,7 +224,6 @@ export function isAdvertisingAllowed(consent: ConsentResult): boolean {
     // @feature:admob:start [disabled]
     // isVendorAllowed(consent, 'admob') ||
     // @feature:admob:end
-    isVendorAllowed(consent, 'applovin') ||
     isVendorAllowed(consent, 'facebook') ||
     consent.grants.advertising
   );

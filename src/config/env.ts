@@ -9,17 +9,6 @@ import {
   FIREBASE_PROJECT_ID,
   REVENUECAT_IOS_KEY,
   REVENUECAT_ANDROID_KEY,
-  // @feature:applovin-max:start [disabled]
-  // APPLOVIN_SDK_KEY,
-  // APPLOVIN_BANNER_AD_UNIT_IOS,
-  // APPLOVIN_BANNER_AD_UNIT_ANDROID,
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_IOS,
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_ANDROID,
-  // APPLOVIN_REWARDED_AD_UNIT_IOS,
-  // APPLOVIN_REWARDED_AD_UNIT_ANDROID,
-  // APPLOVIN_APP_OPEN_AD_UNIT_IOS,
-  // APPLOVIN_APP_OPEN_AD_UNIT_ANDROID,
-  // @feature:applovin-max:end
   // @feature:admob:start [disabled]
   // ADMOB_APP_ID_IOS,
   // ADMOB_APP_ID_ANDROID,
@@ -36,9 +25,9 @@ import {
   // @feature:admob:end
   FACEBOOK_APP_ID,
   FACEBOOK_CLIENT_TOKEN,
-  // @feature:adjust:start
-  ADJUST_APP_TOKEN_ANDROID,
-  ADJUST_APP_TOKEN_IOS,
+  // @feature:adjust:start [disabled]
+  // ADJUST_APP_TOKEN_ANDROID,
+  // ADJUST_APP_TOKEN_IOS,
   // @feature:adjust:end
   USER_CENTRIC,
   USER_CENTRIC_RULESET_ID_ANDROID,
@@ -59,17 +48,6 @@ export type Env = {
   FIREBASE_PROJECT_ID: string
   REVENUECAT_IOS_KEY: string
   REVENUECAT_ANDROID_KEY: string
-  // @feature:applovin-max:start [disabled]
-  // APPLOVIN_SDK_KEY: string
-  // APPLOVIN_BANNER_AD_UNIT_IOS: string
-  // APPLOVIN_BANNER_AD_UNIT_ANDROID: string
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_IOS: string
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_ANDROID: string
-  // APPLOVIN_REWARDED_AD_UNIT_IOS: string
-  // APPLOVIN_REWARDED_AD_UNIT_ANDROID: string
-  // APPLOVIN_APP_OPEN_AD_UNIT_IOS: string
-  // APPLOVIN_APP_OPEN_AD_UNIT_ANDROID: string
-  // @feature:applovin-max:end
   // @feature:admob:start [disabled]
   // ADMOB_APP_ID_IOS: string
   // ADMOB_APP_ID_ANDROID: string
@@ -86,9 +64,9 @@ export type Env = {
   // @feature:admob:end
   FACEBOOK_APP_ID: string
   FACEBOOK_CLIENT_TOKEN: string
-  // @feature:adjust:start
-  ADJUST_APP_TOKEN_ANDROID: string
-  ADJUST_APP_TOKEN_IOS: string
+  // @feature:adjust:start [disabled]
+  // ADJUST_APP_TOKEN_ANDROID: string
+  // ADJUST_APP_TOKEN_IOS: string
   // @feature:adjust:end
   USER_CENTRIC: string
   USER_CENTRIC_RULESET_ID_ANDROID: string
@@ -109,17 +87,6 @@ const env: Env = {
   FIREBASE_PROJECT_ID: FIREBASE_PROJECT_ID ?? '',
   REVENUECAT_IOS_KEY: REVENUECAT_IOS_KEY ?? '',
   REVENUECAT_ANDROID_KEY: REVENUECAT_ANDROID_KEY ?? '',
-  // @feature:applovin-max:start [disabled]
-  // APPLOVIN_SDK_KEY: APPLOVIN_SDK_KEY ?? '',
-  // APPLOVIN_BANNER_AD_UNIT_IOS: APPLOVIN_BANNER_AD_UNIT_IOS ?? '',
-  // APPLOVIN_BANNER_AD_UNIT_ANDROID: APPLOVIN_BANNER_AD_UNIT_ANDROID ?? '',
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_IOS: APPLOVIN_INTERSTITIAL_AD_UNIT_IOS ?? '',
-  // APPLOVIN_INTERSTITIAL_AD_UNIT_ANDROID: APPLOVIN_INTERSTITIAL_AD_UNIT_ANDROID ?? '',
-  // APPLOVIN_REWARDED_AD_UNIT_IOS: APPLOVIN_REWARDED_AD_UNIT_IOS ?? '',
-  // APPLOVIN_REWARDED_AD_UNIT_ANDROID: APPLOVIN_REWARDED_AD_UNIT_ANDROID ?? '',
-  // APPLOVIN_APP_OPEN_AD_UNIT_IOS: APPLOVIN_APP_OPEN_AD_UNIT_IOS ?? '',
-  // APPLOVIN_APP_OPEN_AD_UNIT_ANDROID: APPLOVIN_APP_OPEN_AD_UNIT_ANDROID ?? '',
-  // @feature:applovin-max:end
   // @feature:admob:start [disabled]
   // ADMOB_APP_ID_IOS: ADMOB_APP_ID_IOS ?? '',
   // ADMOB_APP_ID_ANDROID: ADMOB_APP_ID_ANDROID ?? '',
@@ -136,9 +103,9 @@ const env: Env = {
   // @feature:admob:end
   FACEBOOK_APP_ID: FACEBOOK_APP_ID ?? '',
   FACEBOOK_CLIENT_TOKEN: FACEBOOK_CLIENT_TOKEN ?? '',
-  // @feature:adjust:start
-  ADJUST_APP_TOKEN_ANDROID: ADJUST_APP_TOKEN_ANDROID ?? '',
-  ADJUST_APP_TOKEN_IOS: ADJUST_APP_TOKEN_IOS ?? '',
+  // @feature:adjust:start [disabled]
+  // ADJUST_APP_TOKEN_ANDROID: ADJUST_APP_TOKEN_ANDROID ?? '',
+  // ADJUST_APP_TOKEN_IOS: ADJUST_APP_TOKEN_IOS ?? '',
   // @feature:adjust:end
   USER_CENTRIC: USER_CENTRIC ?? '',
   USER_CENTRIC_RULESET_ID_ANDROID: USER_CENTRIC_RULESET_ID_ANDROID ?? '',
